@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="WOW that&#x27;s really cool"><meta name="theme-color" content="#0c0914"><title>Leeeee</title><link rel="stylesheet" href="style.css?v=d01e229feef3"><link rel="icon" href="uploads/7e2b1d2b4e2d95ce46c76605d051e316.gif"><meta property="og:type" content="website">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="WOW that&#x27;s really cool"><meta name="theme-color" content="#0c0914"><title>Leeeee · Afterglow</title><link rel="stylesheet" href="base.css?v=ac8a1e6395"><link rel="stylesheet" href="afterglow.css?v=e4bfdc2304"><link rel="stylesheet" href="intro.css?v=3903cffef3"><link rel="icon" href="uploads/7e2b1d2b4e2d95ce46c76605d051e316.gif"><link rel="stylesheet" href="cursor.css?v=0d1a7f8eba"><meta property="og:type" content="website">
 <meta property="og:title" content="Leeeee">
 <meta property="og:description" content="WOW that&#x27;s really cool">
 <meta property="og:url" content="https://lor4ici-cmyk.github.io/leeeee/">
@@ -6,9 +6,124 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Leeeee">
 <meta name="twitter:description" content="WOW that&#x27;s really cool">
-<meta name="twitter:image" content="https://lor4ici-cmyk.github.io/leeeee/assets/share.jpg"></head><body data-static="true">
-<div id="background"></div><video id="bgvideo" muted loop playsinline preload="none"></video><div class="shade"></div><canvas id="particles"></canvas><div class="grain"></div>
-<header class="topbar"><a class="brand" href="#">✳ <span>personal space</span></a><span class="top-note">a little corner of the internet</span></header>
-<main><div class="profile-wrap"><div class="eyebrow">WELCOME TO MY WORLD <span>✦</span></div><article id="profile" class="profile"><div id="banner"></div><div class="card-body"><div class="identity"><div id="avatar" class="avatar"></div><div class="identity-text"><div class="name-line"><h1 id="name">Leeeee</h1><span id="badge" title="Личная декоративная отметка">✦</span></div><span id="handle">@lor4ictop</span></div><span class="online" hidden></span></div><p id="bio">WOW that&#x27;s really cool </p><div class="meta"><span id="location"></span><span id="clock"></span></div><div class="divider"></div><div id="links"><a href="https://github.com/lor4ici-cmyk"><span class="link-icon">⌘</span><span class="link-label">GitHub</span></a><a href="https://t.me/leeeee_official"><span class="link-icon">◈</span><span class="link-label">Telegram</span></a><a href="https://www.roblox.com/users/1899663077/profile"><span class="link-icon">⏣</span><span class="link-label">Roblox</span></a><a href="https://www.twitch.tv/bashrly"><span class="link-icon">↗</span><span class="link-label">Twitch</span></a><a href="https://steamcommunity.com/profiles/76561199406492350/"><span class="link-icon">↗</span><span class="link-label">Steam</span></a><a href="https://animelib.org/ru/user/10055400"><span class="link-icon">↗</span><span class="link-label">AniLib</span></a></div><div id="widgets"></div><section id="player" hidden><button id="play" aria-label="Воспроизвести музыку">▶</button><div class="track-info"><strong id="track"></strong><span id="artist"></span></div><div class="equalizer"><i></i><i></i><i></i><i></i></div><input id="volume" type="range" min="0" max="100" aria-label="Громкость"></section><div class="card-footer"><span>✧ stay a little longer</span><span id="localtime"></span></div></div></article><footer class="page-footer">made to be <em>myself.</em> <span>✳</span></footer></div></main>
-<div id="gate" hidden><div class="gate-orbit" aria-hidden="true">✳</div><button id="enter" type="button"><span id="gateText">WELCOME</span><span aria-hidden="true">↗</span></button><p>PERSONAL SPACE · LOADING YOUR VIBE</p></div><audio id="audio" loop preload="none"></audio><div id="toast" role="status"></div>
-<script src="app.js?v=3643c83b0300"></script><script src="enhancements.js?v=ee1302a2362e"></script><script src="studio-v3.js?v=a8646de396f9"></script><script src="studio-v4.js?v=2dd751933336"></script><script src="studio-v5.js?v=88ae45ee0748"></script><script src="studio-v6.js?v=e862131a679e"></script></body></html>
+<meta name="twitter:image" content="https://lor4ici-cmyk.github.io/leeeee/assets/share.jpg">
+<link rel="canonical" href="https://lor4ici-cmyk.github.io/leeeee/">
+</head>
+<body class="welcoming" data-scene="dusk" data-view="all">
+<div id="sky" aria-hidden="true">
+<img src="assets/dusk.png" class="selected" alt=""><img src="assets/summer.png" alt=""><img src="assets/night.png" alt="">
+</div>
+<div class="shade"></div><canvas id="particles" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="star" d="M24 0C27 18 30 21 48 24C30 27 27 30 24 48C21 30 18 27 0 24C18 21 21 18 24 0Z"/>
+<g id="mark"><use href="#star"/><ellipse cx="24" cy="24" rx="32" ry="8" fill="none" stroke="currentColor" stroke-width="1.25" transform="rotate(-32 24 24)"/></g>
+</defs></svg>
+
+<header>
+  <div class="word"><svg viewBox="-6 -6 60 60"><use href="#mark"/></svg>Afterglow</div>
+  <div class="controls">
+    <button class="tool" id="reset" hidden>Reset</button>
+    <button class="tool" id="edit" aria-pressed="false"><span>Edit layout</span></button>
+    <button class="tool" id="motion"></button><button class="tool" id="full"></button>
+  </div>
+</header>
+<section id="gate" aria-label="Вход в Afterglow">
+  <div class="welcome">
+    <p>Welcome to my world</p>
+    <div class="signature">
+      <svg class="orbit" aria-hidden="true" viewBox="0 0 640 220">
+        <defs>
+          <linearGradient id="tail"><stop stop-color="white"/><stop offset=".45" stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity=".94"/></linearGradient>
+        </defs>
+        <ellipse cx="320" cy="111" rx="309" ry="51" transform="rotate(-13 320 111)" stroke="url(#tail)" stroke-width="1.25" fill="none"/>
+        <use href="#star" transform="translate(536 20) scale(.8)"/>
+        <use href="#star" transform="translate(579 5) scale(.34)"/>
+        <use href="#star" transform="translate(70 172) scale(.54)"/>
+        <circle cx="47" cy="159" r="2.2"/>
+      </svg>
+      <h1 id="signatureName">Leeeee</h1>
+    </div>
+    <button id="enter" class="lens" type="button">Click to enter <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/></svg></span></button>
+  </div>
+  <button id="introMusic" class="tool" type="button">
+    <img alt=""><span class="recordInfo"><strong></strong><small></small></span>
+    <span class="miniPlay"></span>
+  </button>
+</section>
+<main tabindex="-1">
+<div class="desktop">
+  <div class="middle">
+    <article id="profile" class="lens" aria-label="Leeeee">
+      <div class="identity">
+        <div class="who">
+          <div class="halo"><img id="avatar" alt="Аватар"></div>
+          <div class="names"><div class="name-row"><h1 id="name">Leeeee</h1><svg viewBox="0 0 48 48"><use href="#star"/></svg></div>
+          <span id="handle">@lor4ictop</span></div>
+        </div>
+        <p id="bio">WOW that&#x27;s really cool </p>
+        <button id="roxy" aria-label="Взаимодействовать с персонажем">
+          <span class="breath"><img class="art" src="assets/roxy.webp" alt="">
+          <span class="face"><img src="assets/roxy.webp" alt=""><span class="eyes"><img src="assets/roxy.webp" alt=""></span><i></i><i></i></span></span>
+          <span class="reaction" aria-hidden="true">♥</span>
+        </button>
+      </div>
+
+      <div id="links"></div>
+    </article>
+    <section id="player" class="lens" aria-label="Музыкальный плеер">
+        <div class="music">
+          <button id="artwork" aria-expanded="false" aria-label="Развернуть плеер"><b class="vinyl"></b><img id="cover" alt=""><span></span></button>
+          <div class="track"><strong id="track"></strong><small id="artist"></small></div>
+          <div id="meters" aria-hidden="true"></div>
+          <button id="play" aria-label="Воспроизвести"></button>
+          <div class="volume"><button id="mute" aria-label="Выключить звук"></button>
+            <input id="volume" type="range" min="0" max="100" aria-label="Громкость"></div>
+        </div>
+        <div class="details"><div><div class="large-art"><img alt=""><div id="spectrum"></div></div></div></div>
+        <div class="timeline"><time id="elapsed">0:00</time><div class="scrub"><canvas id="wave"></canvas>
+        <input id="seek" type="range" min="0" max="100" step="0.05" value="0" aria-label="Перемотка"></div><time id="length">–:––</time></div>
+      </section>
+
+  </div>
+  <div class="stack" id="left">
+    <section class="widget lens" id="time" data-label="Clock">
+      <button id="zone" title="Переключить между Токио и местным временем">
+        <span class="title"><span id="city">Tokyo</span><span id="tz">JST</span></span>
+        <span id="hours">00:00</span>
+        <span id="date"></span>
+      </button>
+    </section>
+    <section class="widget lens" id="gallery" data-label="Gallery">
+      <div class="title"><span class="label">Gallery</span><span id="count"></span></div>
+      <button id="photo" aria-label="Рассмотреть иллюстрацию"><img alt=""><span></span></button>
+      <div class="paging"><button id="prev" title="Предыдущая"></button><div id="dots"></div><button id="next" title="Следующая"></button></div>
+    </section>
+  </div>
+  <div class="stack" id="right">
+    <section class="widget lens" id="projects" data-label="Projects">
+      <a class="title" href="https://github.com/lor4ici-cmyk?tab=repositories" target="_blank" rel="noopener noreferrer"><span class="label">Projects</span></a>
+      <div id="repos"></div>
+    </section>
+    <section class="widget lens" id="contact" data-label="Discord">
+      <div class="title"><span class="label">Discord</span><button id="copy" aria-label="Скопировать ник" title="Скопировать ник"></button></div>
+      <div id="account"><img alt=""><div><strong>lor4ictop</strong><small id="state">Status hidden</small></div></div>
+      <button id="discord" aria-pressed="false" title="Получить статус Discord через Lanyard">Check status</button>
+    </section>
+  </div>
+</div>
+</main>
+<footer>
+  <nav class="tool" aria-label="Вид и обои">
+    <div id="layouts"></div><b></b><div id="themes"></div>
+  </nav>
+</footer>
+<dialog id="viewer">
+  <img alt="">
+  <button id="close" class="tool" aria-label="Закрыть"></button>
+  <div><button id="back" class="tool" aria-label="Назад"></button><strong></strong><button id="forward" class="tool" aria-label="Дальше"></button><button id="apply" class="tool">Set wallpaper</button></div>
+</dialog>
+<div id="feedback" role="status"></div>
+<audio id="audio" preload="auto" loop></audio>
+<script src="profile.js?v=05f1b11eb2"></script><script src="media-data.js?v=9e01ecc455"></script><script src="core.js?v=cf610cfba7"></script>
+<script src="afterglow.js?v=deeae46bff"></script><script src="glass.js?v=0c572883f7"></script><script src="intro.js?v=169c5b7295"></script>
+</body></html>

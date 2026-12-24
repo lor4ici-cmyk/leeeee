@@ -1,0 +1,15 @@
+/* Bibata Modern Classic, 24px, original Xcursor hotspots. */
+@media (any-pointer: fine) {
+  html, body, body #gate, body #profile {
+    cursor: url("assets/bibata/arrow.png") 5 1, default;
+    cursor: image-set(url("assets/bibata/arrow.png") 1x, url("assets/bibata/arrow@2x.png") 2x) 5 1, default;
+  }
+  body a[href], body button, body input[type="range"], body label[for] {
+    cursor: url("assets/bibata/hand.png") 10 1, pointer;
+    cursor: image-set(url("assets/bibata/hand.png") 1x, url("assets/bibata/hand@2x.png") 2x) 10 1, pointer;
+  }
+  body input[type="text"], body textarea {
+    cursor: url("assets/bibata/text.png") 12 12, text;
+    cursor: image-set(url("assets/bibata/text.png") 1x, url("assets/bibata/text@2x.png") 2x) 12 12, text;
+  }
+}
